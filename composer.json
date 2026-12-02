@@ -2,6 +2,6 @@
     "name": "webscrapingapi/php-sdk",
     "description": "SDK for sending http requests written in php",
     "require": {
-        "symfony/http-client": "^6.1"
+        "symfony/http-client": "^8.2"
     }
 }
